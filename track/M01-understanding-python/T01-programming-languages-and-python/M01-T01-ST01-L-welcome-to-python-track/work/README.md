@@ -2,26 +2,27 @@
 
 ## My Name
 
-Write your name.
+Ankitha
 
 ## What I Learned in Foundation Month
 
-Write at least three things you learned.
+I learned how to analyse a problem . How important logics are.Thinking step-by-step and breaking down a problem into smaller parts.
+re.
 
 ## Why I Selected Python
 
-Write your reason in your own words.
+I selected Python because I want to build applications using data, automation and AI.
 
 ## My Career Goal
 
-Write the role you want to achieve.
+I want to become a Python Developerieve.
 
 ## What I Understood Today
 
 Complete these sentences:
 
-Programming means:
+Programming means: Process or approach of solving a prgram or problem
 
-Python is:
+Python is: high level ,general purpose hybrid programming language.and it is very easy to understand and use.
 
-In this track, I will learn:
+In this track, I will learn python programming.
