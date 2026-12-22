@@ -7,7 +7,7 @@ Ankitha
 ## What I Learned in Foundation Month
 
 I learned how to analyse a problem . How important logics are.Thinking step-by-step and breaking down a problem into smaller parts.
-re.
+
 
 ## Why I Selected Python
 
